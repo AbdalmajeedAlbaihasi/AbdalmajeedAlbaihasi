@@ -26,6 +26,8 @@ The system includes driving license applications, driving tests, license issuanc
 
 [View Project](https://github.com/AbdalmajeedAlbaihasi/DVLD-Driving-License-Management-System)
 
+[Watch Project Demo on YouTube](https://youtu.be/n1XF8vj7CCg?si=ss9u-9GQCh6VQ627)
+
 ### Doctor Appointment Management System
 
 A team-based backend project for managing doctors, patients, appointments, and medical services using ASP.NET Core Web API.
@@ -44,6 +46,8 @@ A hotel management application featuring room management, reservations, customer
 
 [View Project](https://github.com/AbdalmajeedAlbaihasi/Luxera_Hotel_Management_System)
 
+[Watch Project Demo on YouTube](https://youtu.be/V0pHD2JvmH0?si=ROHdiY0NVjoo9_Tq)
+
 ### CollabSpaceAI – Team Training Project
 
 An AI-powered project management and team collaboration platform developed as part of a team training program.
@@ -51,6 +55,8 @@ An AI-powered project management and team collaboration platform developed as pa
 **My Role:** Backend Developer – Meetings Management Module.
 
 I contributed to meeting scheduling, participant management, and the development of related RESTful APIs.
+
+[View Project](https://github.com/AbdalmajeedAlbaihasi/CollabSpaceAI-WebService.git)
 
 ## Currently Learning
 
